@@ -69,3 +69,18 @@ deploy:
   description: Deploy related posts
 
 
+mysql:
+  label: MySQL
+  permalink: /mysql
+  description: MySQL 相关文章
+
+django:
+  label: Django
+  permalink: /django
+  description: Django related posts
+
+database:
+  label: Database
+  permalink: /database
+  description: Database related posts
+
